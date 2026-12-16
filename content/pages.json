@@ -1,0 +1,88 @@
+[
+  {
+    "route": "/afspraak/",
+    "title": "Maak een afspraak | Mind Your Body Lab",
+    "description": "Plan een kennismaking met Mind Your Body Lab in Heiloo.",
+    "file": "afspraak.html"
+  },
+  {
+    "route": "/artikelen/balansmeting/",
+    "title": "Wat zegt een balansmeting? | Mind Your Body Lab",
+    "description": "Balans is een samenspel van verschillende zintuigen en je bewegingen.",
+    "file": "artikelen--balansmeting.html"
+  },
+  {
+    "route": "/artikelen/brein-en-beweging/",
+    "title": "Brein, ogen en bewegen na een ongeval | Mind Your Body Lab",
+    "description": "Wat kan het betekenen als dagelijkse taken na een ongeval meer moeite kosten?",
+    "file": "artikelen--brein-en-beweging.html"
+  },
+  {
+    "route": "/artikelen/",
+    "title": "Artikelen | Mind Your Body Lab",
+    "description": "Lees over sport, zicht, balans en dagelijks functioneren.",
+    "file": "artikelen.html"
+  },
+  {
+    "route": "/artikelen/zicht-in-sport/",
+    "title": "De rol van zicht in sportprestaties | Mind Your Body Lab",
+    "description": "Waarom kijken, verwerken en reageren samenkomen tijdens elke wedstrijd.",
+    "file": "artikelen--zicht-in-sport.html"
+  },
+  {
+    "route": "/contact/",
+    "title": "Contact | Mind Your Body Lab",
+    "description": "Contactgegevens en adres van Mind Your Body Lab in Heiloo.",
+    "file": "contact.html"
+  },
+  {
+    "route": "/het-mybl-lab/",
+    "title": "Het MYBL Lab | Mind Your Body Lab",
+    "description": "Ontdek Senaptec, BTrackS, FitLights, Bioptor en de functionele metingen bij MYBL in Heiloo.",
+    "file": "het-mybl-lab.html"
+  },
+  {
+    "route": "/",
+    "title": "Zicht, brein en beweging in balans | Mind Your Body Lab",
+    "description": "Mind Your Body Lab in Heiloo: persoonlijke neuro-visuele en sensorisch-motorische metingen en training voor sporters en patiënten.",
+    "file": "home.html"
+  },
+  {
+    "route": "/over-ons/",
+    "title": "Over ons | Mind Your Body Lab",
+    "description": "Maak kennis met de visie en aanpak van Mind Your Body Lab in Heiloo.",
+    "file": "over-ons.html"
+  },
+  {
+    "route": "/patienten/",
+    "title": "Patiënten | Mind Your Body Lab",
+    "description": "Functionele metingen en training bij dagelijkse uitdagingen, neurologische aandoeningen en na een ongeval, als aanvulling op reguliere zorg.",
+    "file": "patienten.html"
+  },
+  {
+    "route": "/privacy/",
+    "title": "Privacy | Mind Your Body Lab",
+    "description": "Informatie over het gebruik van contactgegevens bij Mind Your Body Lab.",
+    "file": "privacy.html"
+  },
+  {
+    "route": "/sport-performance/",
+    "title": "Sport Performance | Mind Your Body Lab",
+    "description": "Sportgerichte neuro-visuele metingen en sensorisch-motorische training voor sporters in Heiloo.",
+    "file": "sport-performance.html"
+  },
+  {
+    "route": "/bedankt/",
+    "title": "Bedankt | Mind Your Body Lab",
+    "description": "Bevestiging van je afspraakaanvraag.",
+    "file": "bedankt.html",
+    "noindex": true
+  },
+  {
+    "route": "/404.html",
+    "title": "Pagina niet gevonden | Mind Your Body Lab",
+    "description": "Pagina niet gevonden.",
+    "file": "404.html",
+    "noindex": true
+  }
+]
