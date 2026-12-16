@@ -14,3 +14,51 @@
   MYBL_LIVE = "false"
 [context.branch-deploy.environment]
   MYBL_LIVE = "false"
+
+[context.production.environment]
+  MYBL_LIVE = "true"
+
+[[redirects]]
+  from = "/verbeter-je-balans/"
+  to = "/artikelen/balansmeting/"
+  status = 301
+
+[[redirects]]
+  from = "/test-je-brein/"
+  to = "/het-mybl-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/aandoeningen/"
+  to = "/patienten/"
+  status = 301
+
+[[redirects]]
+  from = "/voor-wie/"
+  to = "/#voor-wie"
+  status = 301
+
+[[redirects]]
+  from = "/intakeformulier/"
+  to = "/afspraak/"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy/"
+  to = "/privacy/"
+  status = 301
+
+[[redirects]]
+  from = "/senaptec-sensory-performance-scan/"
+  to = "/het-mybl-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/screen/"
+  to = "/het-mybl-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/screen-u-of-uw-kind-zelf-checklist/"
+  to = "/kinderen/"
+  status = 301
