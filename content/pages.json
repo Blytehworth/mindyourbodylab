@@ -30,6 +30,12 @@
     "file": "artikelen--zicht-in-sport.html"
   },
   {
+    "route": "/clinics/",
+    "title": "Clinics voor scholen, bedrijven en feesten | Mind Your Body Lab",
+    "description": "Ontdek interactieve clinics rond zicht, brein en beweging voor scholen, bedrijven en feesten bij Mind Your Body Lab in Heiloo.",
+    "file": "clinics.html"
+  },
+  {
     "route": "/contact/",
     "title": "Contact | Mind Your Body Lab",
     "description": "Contactgegevens en adres van Mind Your Body Lab in Heiloo.",
