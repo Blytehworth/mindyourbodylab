@@ -7,50 +7,50 @@
   },
   {
     "route": "/artikelen/balansmeting/",
-    "title": "Wat zegt een balansmeting? | Mind Your Body Lab",
-    "description": "Balans is een samenspel van verschillende zintuigen en je bewegingen.",
+    "title": "Wat is een balansmeting? | MYBL Heiloo",
+    "description": "Ontdek wat een balansmeting kan vertellen over houdingscontrole en evenwicht.",
     "file": "artikelen--balansmeting.html"
   },
   {
     "route": "/artikelen/brein-en-beweging/",
-    "title": "Brein, ogen en bewegen na een ongeval | Mind Your Body Lab",
-    "description": "Wat kan het betekenen als dagelijkse taken na een ongeval meer moeite kosten?",
+    "title": "Visuele klachten en bewegen na een ongeval | MYBL",
+    "description": "Lees over de samenwerking tussen zicht, brein en beweging bij dagelijkse uitdagingen na een ongeval.",
     "file": "artikelen--brein-en-beweging.html"
   },
   {
     "route": "/artikelen/",
-    "title": "Artikelen | Mind Your Body Lab",
-    "description": "Lees over sport, zicht, balans en dagelijks functioneren.",
+    "title": "Visuele training, sportvisie & balans | MYBL Artikelen",
+    "description": "Lees over visuele verwerking, sportprestaties, balansmetingen en dagelijks functioneren.",
     "file": "artikelen.html"
   },
   {
     "route": "/artikelen/zicht-in-sport/",
-    "title": "De rol van zicht in sportprestaties | Mind Your Body Lab",
-    "description": "Waarom kijken, verwerken en reageren samenkomen tijdens elke wedstrijd.",
+    "title": "Sports vision: zicht en reactiesnelheid in sport | MYBL",
+    "description": "Lees hoe visuele waarneming, informatieverwerking en reageren samenkomen tijdens sport.",
     "file": "artikelen--zicht-in-sport.html"
   },
   {
     "route": "/clinics/",
-    "title": "Clinics voor scholen, bedrijven en feesten | Mind Your Body Lab",
-    "description": "Ontdek interactieve clinics rond zicht, brein en beweging voor scholen, bedrijven en feesten bij Mind Your Body Lab in Heiloo.",
+    "title": "Interactieve clinics & teamuitjes in Heiloo | MYBL",
+    "description": "Ontdek clinics voor scholen, bedrijven en feesten in regio Alkmaar: interactieve opdrachten rond zicht, brein, beweging en coördinatie.",
     "file": "clinics.html"
   },
   {
     "route": "/contact/",
-    "title": "Contact | Mind Your Body Lab",
-    "description": "Contactgegevens en adres van Mind Your Body Lab in Heiloo.",
+    "title": "Contact & locatie Heiloo, regio Alkmaar | Mind Your Body Lab",
+    "description": "Neem contact op met Mind Your Body Lab aan de Kennemerstraatweg in Heiloo voor vragen over visuele training, metingen en clinics.",
     "file": "contact.html"
   },
   {
     "route": "/het-mybl-lab/",
-    "title": "Het MYBL Lab | Mind Your Body Lab",
-    "description": "Ontdek Senaptec, BTrackS, FitLights, Bioptor en de functionele metingen bij MYBL in Heiloo.",
+    "title": "Visuele screening, balansmeting & neuro-visuele training | MYBL",
+    "description": "Ontdek de technologie en methoden voor visuele verwerking, oogsamenwerking, balans, reactiesnelheid en sensorisch-motorische training.",
     "file": "het-mybl-lab.html"
   },
   {
     "route": "/",
-    "title": "Zicht, brein en beweging in balans | Mind Your Body Lab",
-    "description": "Mind Your Body Lab in Heiloo: persoonlijke neuro-visuele en sensorisch-motorische metingen en training voor sporters en patiënten.",
+    "title": "Visuele training & neuro-visuele metingen in Heiloo | MYBL",
+    "description": "Mind Your Body Lab in Heiloo, regio Alkmaar: visuele training, balansmetingen en oog-handcoördinatie voor sporters, volwassenen en kinderen.",
     "file": "home.html"
   },
   {
@@ -61,8 +61,8 @@
   },
   {
     "route": "/patienten/",
-    "title": "Patiënten | Mind Your Body Lab",
-    "description": "Functionele metingen en training bij dagelijkse uitdagingen, neurologische aandoeningen en na een ongeval, als aanvulling op reguliere zorg.",
+    "title": "Balans en visuele training na letsel | MYBL Heiloo",
+    "description": "Functionele metingen van balans, visuele verwerking en coördinatie bij neurologische klachten of na een ongeval, aanvullend op reguliere zorg.",
     "file": "patienten.html"
   },
   {
@@ -73,8 +73,8 @@
   },
   {
     "route": "/sport-performance/",
-    "title": "Sport Performance | Mind Your Body Lab",
-    "description": "Sportgerichte neuro-visuele metingen en sensorisch-motorische training voor sporters in Heiloo.",
+    "title": "Sports vision training & reactiesnelheid | MYBL Heiloo",
+    "description": "Sportvisie, visuele training, reactiesnelheid en oog-handcoördinatie voor sporters. Ontdek sportgerichte metingen bij MYBL in Heiloo.",
     "file": "sport-performance.html"
   },
   {
@@ -93,8 +93,8 @@
   },
   {
     "route": "/kinderen/",
-    "title": "Kinderen met leerproblemen | Mind Your Body Lab Heiloo",
-    "description": "Functionele visuele en motorische vaardigheden bij kinderen met lees-, schrijf- en leerproblemen. Ontdek de aanpak van MYBL in Heiloo.",
+    "title": "Visuele training bij lees- en leerproblemen | MYBL Heiloo",
+    "description": "Heeft je kind moeite met lezen, schrijven of oogsamenwerking? Ontdek functionele visuele metingen en passende begeleiding in Heiloo.",
     "file": "kinderen.html"
   }
 ]
