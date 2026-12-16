@@ -90,5 +90,11 @@
     "description": "Pagina niet gevonden.",
     "file": "404.html",
     "noindex": true
+  },
+  {
+    "route": "/kinderen/",
+    "title": "Kinderen met leerproblemen | Mind Your Body Lab Heiloo",
+    "description": "Functionele visuele en motorische vaardigheden bij kinderen met lees-, schrijf- en leerproblemen. Ontdek de aanpak van MYBL in Heiloo.",
+    "file": "kinderen.html"
   }
 ]
